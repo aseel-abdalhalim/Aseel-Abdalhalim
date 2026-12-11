@@ -1,4 +1,4 @@
-# Hi, I'm Aseel Abdulhalim 👋
+# Hi, I'm Aseel Abdalhalim 👋
 
 ### Mechatronics Engineer | Junior Full-Stack Developer | AI & Data Enthusiast
 
